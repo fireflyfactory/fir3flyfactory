@@ -75,6 +75,11 @@ body p {
 
 }
 
+.writing > i {
+    display: block;
+    text-align: center;
+}
+
 /* FOOTER */
 
 footer {
