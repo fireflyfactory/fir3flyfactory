@@ -62,19 +62,34 @@ body p {
 }
 
 main p a {
-    display: block;
-    width: 100%;
+    display: none;
+}
+
+.piece-links {
     box-sizing: border-box;
-    padding: 12px 16px;
-    background-color: darkred;
-    color: #ede0be;
+    width: 100%;
+    padding: 8px 16px;
+    background-color: #ede0be;
     border: 2px solid darkred;
     border-radius: 8px;
 }
 
-main p a:hover {
+.piece-links p {
+    margin: 4px 0;
+}
+
+.piece-links a {
+    display: block;
+    box-sizing: border-box;
+    padding: 10px 12px;
     background-color: #ede0be;
     color: darkred;
+    border-radius: 4px;
+}
+
+.piece-links a:hover {
+    background-color: darkred;
+    color: #ede0be;
     text-decoration: none;
 }
 
